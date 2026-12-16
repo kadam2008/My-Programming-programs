@@ -14,7 +14,7 @@ int main() {
     scanf("%f", &b);
 
     printf("Enter a double value: ");
-    scanf("%lf", &c);
+    scanf("%lf", &c)
 
     printf("Enter a single character: ");
     scanf(" %c", &ch);
